@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        height: 1000px;
+        height: 100vh;
+        background-color: white;
+      }
+      .yinYing {
+        box-shadow: 10px 10px 5px #888888;
+      }
+
+      .flex {
+        display: flex;
+      }
+      .baiSe {
+        background-color: white;
+      }
+      .flex1 {
+        flex: 1;
+      }
+      .top {
+        margin-top: 80px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="flex">
+      <div
+        style="font-size: 0px"
+        class="flex1">
+        空快 用于居中
+      </div>
+      <div class="flex1 top">
+        <p>import cv2</p>
+        <p>import numpy as np</p>
+        <p>img = cv2.imread("") #""内输入图片路径</p>
+        <p>cv2.imshow("", img) #输出图片</p>
+        <p>
+          suoxiao = cv2.resize(img3, None, fx=0.2, fy=0.2)
+          #缩小图片
+        </p>
+        <p>
+          zhuanghuan = cv2.cvtColor(suoxiao, cv2.COLOR_BGR2HSV)
+          #转化彩色
+        </p>
+        <p>
+          zhuanghuan=cv2.cvtColor(image,cv2.COLOR_BGR2GRAY)
+          #转化灰色
+        </p>
+        <p>色彩分割(绿色举例)</p>
+        <p>lower = np.array([[35], [43], [46]])</p>
+        <p>upper = np.array([[77], [255], [255]])</p>
+        <p>img = cv2.inRange(zhuanghuan,lower,upper)</p>
+        <p>波斯滤波</p>
+        <p>blur = cv2.blur(dog, (3,3), 0)</p>
+        <p>结尾</p>
+        <p>cv2.waitKey()</p>
+      </div>
+      <div
+        style="font-size: 0px"
+        class="flex1"></div>
+      # 空快 用于居中
+    </div>
+  </body>
+</html>
